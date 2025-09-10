@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sergipe - Descubra o Estado</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f0f0f0; }
+    header { background: #008000; color: white; padding: 30px; text-align: center; }
+    h1 { margin: 0; }
+    nav { display: flex; flex-wrap: wrap; background: #e0e0e0; }
+    nav button {
+      flex: 1;
+      padding: 15px;
+      border: none;
+      background: #ccc;
+      cursor: pointer;
+      font-weight: bold;
+      transition: backgrou 0.3s;
+    }
+    nav button:hover, nav button.active { background: #fff; border-bottom: 3px solid #008000; }
+    section { display: none; padding: 20px; background: white; }
+    section.active { display: block; }
+    img { max-width: 100%; border-radius: 8px; margin-top: 10px; }
+    footer { background: #008000; color: white; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌞 Sergipe: Terra de Encantos</h1>
+</header>
+
+<nav>
+  <button class="tab active" onclick="showTab(0)">🗺️ Mapa</button>
+  <button class="tab" onclick="showTab(1)">📖 História</button>
+  <button class="tab" onclick="showTab(2)">👥 População</button>
+  <button class="tab" onclick="showTab(3)">🎭 Cultura</button>
+  <button class="tab" onclick="showTab(4)">🏖️ Turismo</button>
+  <button class="tab" onclick="showTab(5)">🌊 Rios</button>
+  <button class="tab" onclick="showTab(6)">💡 Infraestrutura</button>
+</nav>
+
+<section class="active">
+  <h2>🗺️ Mapa de Sergipe</h2>
+  <p>🗺️ Localização e Limites
+  <br>Sergipe é o menor estado do Brasil em área, com cerca de 21.938 km².
+    
+    <br>Faz fronteira:
+    
+    <br>Ao norte: com Alagoas
+    
+   <br>Ao sul e oeste: com a Bahia
+    
+    <br>A leste: com o Oceano Atlântico
+    
+  <br>🧭 Divisão Político-Administrativa
+    O estado é dividido em 75 municípios.
+    
+    A capital é Aracaju, a cidade mais populosa, com mais de 600 mil habitantes.
+    
+    O mapa político mostra:
+    
+    Limites municipais
+    
+    Rodovias estaduais e federais
+    
+    Aeroportos, portos e hidrografia
+    
+  <br>🌍 Regiões Fisiográficas
+    O território é dividido em três sub-regiões do Nordeste:
+    
+    Zona da Mata (leste): mais úmida e urbanizada
+    
+    Agreste (centro): transição entre litoral e sertão
+    
+    Sertão (oeste): clima semiárido e vegetação de caatinga</p>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1004154.0688065784!2d-37.3204749!3d-10.541809749999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x705bd3f16601621%3A0xaccaca6b66fef1d9!2sSergipe!5e0!3m2!1spt-BR!2sbr!4v1751455625861!5m2!1spt-BR!2sbr" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<section>
+  <h2>📖 História</h2>
+  <p>
+    <br>📜 Primeiros contatos e colonização
+    Antes da chegada dos portugueses, a região era habitada por diversos povos indígenas.
+    
+    Em 1501, a costa sergipana foi visitada por Gaspar de Lemos, mas foram os franceses que iniciaram o comércio com os indígenas, trocando pau-brasil, pimenta e algodão.
+    
+    A Coroa portuguesa, preocupada com a presença francesa, enviou jesuítas e soldados para catequizar e dominar os povos nativos — o que gerou conflitos violentos.
+    
+    <img src="guerra.jfif">
+
+    <br>⚔️ Conquista e fundação
+    Em 1590, o capitão Cristóvão de Barros liderou uma expedição militar que derrotou os indígenas e fundou o povoado de São Cristóvão, batizando a região de Sergipe Del Rey.
+    
+    No século XVII, a economia se baseava na criação de gado e no cultivo de cana-de-açúcar, com uso de mão de obra escravizada africana.
+    
+    <br>🏴 Invasões e conflitos
+    Em 1637, durante as Invasões Holandesas, Sergipe foi devastado: plantações queimadas, gado roubado e vilas destruídas.
+    
+    Após a retomada portuguesa, a região foi anexada à Capitania da Bahia, o que gerou descontentamento local.
+    
+    <br>📜 Emancipação e capital planejada
+    Em 8 de julho de 1820, o rei Dom João VI assinou o decreto que separou Sergipe da Bahia, tornando-o uma capitania autônoma.
+    
+    Em 1855, a capital foi transferida de São Cristóvão para Aracaju, uma das primeiras cidades planejadas do Brasil, com ruas retas e acesso facilitado ao porto.
+    
+    <br>🏛️ Curiosidade linguística
+    O nome "Sergipe" vem do tupi: "siri" (siri) + "îy" (rio) + "pe" (em), ou seja, "no rio dos siris", em referência ao Rio Sergipe.</p>
+</section>
+
+<section>
+  <h2>👥 População</h2>
+  <p>População estimada em 2024: <strong>2.291.077 habitantes</strong>. Principais cidades: Aracaju, Socorro, Itabaiana, Lagarto.</p>
+</section>
+
+<section>
+  <h2>🎭 Cultura</h2>
+  <p>Manifestações como Reisado, Taieira, Lambe Sujo e Caboclinhos. Artesanato em cerâmica, couro e renda de bilro.</p>
+</section>
+
+<section>
+  <h2>🏖️ Turismo</h2>
+  <ul>
+    <li>Cânions do Xingó</li>
+    <li>Orla de Atalaia</li>
+    <li>Crôa do Goré</li>
+    <li>Praia do Saco</li>
+    <li>Museu da Gente Sergipana</li>
+  </ul>
+  <img src="https://www.viagensecaminhos.com/melhores-praias-de-sergipe/" alt="Cânions do Xingó">
+</section>
+
+<section>
+  <h2>🌊 Rios Importantes</h2>
+  <ul>
+    <li>Rio São Francisco</li>
+    <img src="rio1.png" alt="2">
+    <li>Rio Sergipe</li>
+    <img src="rio2.png" alt="3">
+    <li>Rio Vaza-Barris</li>
+    <img src="rio3.png" alt="4">
+    <li>Rio Real</li>
+    <img src="rio4.png" alt="5">
+    <li>Rio Japaratuba</li>
+    <img src="rio5.png" alt="6">
+    <li>Rio Piauí</li>
+    <img src="rio6.png" alt="1">
+  </ul>
+</section>
+
+<section>
+  <h2>💡 Infraestrutura</h2>
+  <p><strong>Energia:</strong> Energisa Sergipe</p>
+  <p><strong>Água e esgoto:</strong> Iguá Sergipe e Deso</p>
+</section>
+
+<footer>
+  <p>Desenvolvido por KAUA • © 2025</p>
+</footer>
+
+<script>
+  function showTab(index) {
+    const tabs = document.querySelectorAll('.tab');
+    const sections = document.querySelectorAll('section');
+    tabs.forEach((tab, i) => {
+      tab.classList.toggle('active', i === index);
+      sections[i].classList.toggle('active', i === index);
+    });
+  }
+</script>
+
+</body>
+</html>
